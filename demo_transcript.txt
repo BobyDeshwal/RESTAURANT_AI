@@ -1,0 +1,19 @@
+1. Happy path
+User: I want 2 burgers and 1 coke
+System: Order is created and sent for manager approval.
+Manager: approve
+Result: order status becomes APPROVED and inventory decreases.
+
+2. Infeasible order blocked before approval
+User: I want 100 burgers
+System: Rejected as infeasible because stock is insufficient.
+
+3. Status check mid-flow
+User: what is the status of my order?
+System: Reports the current pending or approved status.
+
+4. Modification triggers reapproval
+User: actually remove the fries
+System: Updates the order and returns it to PENDING_APPROVAL.
+Manager: approve
+Result: the revised order is approved and inventory is adjusted accordingly.

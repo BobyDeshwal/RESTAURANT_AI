@@ -1,0 +1,26 @@
+# Graph Diagram
+
+`mermaid
+---
+config:
+  flowchart:
+    curve: linear
+---
+graph TD;
+	__start__([<p>__start__</p>]):::first
+	agent(agent)
+	tools(tools)
+	manager_review(manager_review)
+	__end__([<p>__end__</p>]):::last
+	__start__ --> agent;
+	agent -.-> __end__;
+	agent -.-> tools;
+	manager_review -.-> __end__;
+	manager_review -.-> tools;
+	tools -.-> agent;
+	tools -.-> manager_review;
+	classDef default fill:#f2f0ff,line-height:1.2
+	classDef first fill-opacity:0
+	classDef last fill:#bfb6fc
+
+`
